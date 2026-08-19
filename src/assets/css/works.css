@@ -1,0 +1,50 @@
+.works {
+  width: 100%;
+  padding: 150px 0;
+}
+
+.works_intro {
+  margin-bottom: 100px;
+}
+
+.works_list {
+  display: flex;
+  flex-direction: column;
+  gap: 200px;
+}
+
+.work {
+  position: relative;
+}
+
+.work_image {
+  width: 80%;
+  height: 600px;
+  overflow: hidden;
+}
+
+.work_image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.work_info {
+  position: absolute;
+  right: 0;
+  bottom: -80px;
+  width: 350px;
+}
+
+.work_title {
+  margin: 10px 0;
+}
+
+.work_description {
+  margin: 10px 0;
+}
+
+.work_stack {
+  margin-top: 20px;
+  font-size: 0.9rem;
+}
