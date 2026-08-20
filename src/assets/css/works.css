@@ -1,6 +1,7 @@
 .works {
   width: 100%;
-  padding: 150px 0;
+  /* padding: 150px 0; */
+  background: var(--bg_y);
 }
 
 .works_intro {
@@ -8,19 +9,22 @@
 }
 
 .works_list {
-  display: flex;
-  flex-direction: column;
-  gap: 200px;
+  /* display: flex; */
+  /* flex-direction: column; */
+  /* gap: 200px; */
 }
 
 .work {
   position: relative;
+  min-height: 200vh;
 }
 
 .work_image {
-  width: 80%;
-  height: 600px;
-  overflow: hidden;
+  position: sticky;
+  top: 0;
+
+  width: 100%;
+  height: 100vh;
 }
 
 .work_image img {
@@ -30,21 +34,14 @@
 }
 
 .work_info {
-  position: absolute;
-  right: 0;
-  bottom: -80px;
-  width: 350px;
-}
+  position: relative;
+  z-index: 2;
 
-.work_title {
-  margin: 10px 0;
-}
+  width: 100%;
+  height: 100vh;
+  /* margin-left: auto; */
+  /* margin-right: 10%; */
 
-.work_description {
-  margin: 10px 0;
-}
-
-.work_stack {
-  margin-top: 20px;
-  font-size: 0.9rem;
+  /* padding: 100px 0; */
+  background: var(--bg_y);
 }

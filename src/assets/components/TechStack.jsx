@@ -1,4 +1,5 @@
 import React from 'react'
+import '../css/techStack.css'
 
 const TechStack = () => {
   return (
