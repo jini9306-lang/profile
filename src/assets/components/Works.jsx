@@ -30,13 +30,38 @@ const Works = () => {
                   {work.title}
                 </h2>
 
-                <p className="work_description ko">
-                  {work.description}
+                <p className="work_tagline ko">
+                  {work.tagline}
                 </p>
+
+                {work.description && (
+                  <p className="work_description ko">
+                    {work.description}
+                  </p>
+                )}
+
+                {work.retrospective && (
+                  <p className="work_retrospective ko">
+                    {work.retrospective}
+                  </p>
+                )}
 
                 <p className="work_stack en">
                   {work.stack}
                 </p>
+
+                <div className="work_links">
+                  {work.link && (
+                    <a href={work.link} target="_blank" rel="noopener noreferrer" className="work_link en">
+                      SITE
+                    </a>
+                  )}
+                  {work.pptLink && (
+                    <a href={work.pptLink} target="_blank" rel="noopener noreferrer" className="work_link en">
+                      PPT
+                    </a>
+                  )}
+                </div>
               </div>
 
             </article>

@@ -1,6 +1,7 @@
 .keywords {
   width: 100%;
   height: 100vh;
+  /* background: linear-gradient(180deg, var(--bg), var(--bg_y)); */
 }
 .keywords_intro {
   padding-top: 100px;

@@ -1,0 +1,30 @@
+.tech_stack {
+  width: 100%;
+  padding: 150px 0 100px;
+  background-color: var(--bg_b);
+  color: var(--bg);
+}
+
+.tech_intro {
+  margin-bottom: 100px;
+}
+
+.tech_group {
+  margin-bottom: 80px;
+}
+
+.tech_group h2 {
+  margin-bottom: 30px;
+}
+
+.tech_list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.tech_item {
+  padding: 15px 25px;
+  border: 1px solid var(--bg);
+  border-radius: 50px;
+}
